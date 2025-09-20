@@ -1,0 +1,182 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+ <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      text-align: center;
+
+      margin-top: 50px;
+
+    }
+
+    input {
+
+      padding: 8px;
+
+      width: 200px;
+
+    }
+
+    button {
+
+      padding: 8px 12px;
+
+      margin-left: 5px;
+
+    }
+
+    ul {
+
+      list-style: none;
+
+      padding: 0;
+
+      margin-top: 20px;
+
+    }
+
+    li {
+
+      margin: 5px 0;
+
+      padding: 5px;
+
+      background: #f2f2f2;
+
+      border-radius: 5px;
+
+    }
+
+  </style>
+  </head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Hello, I'm Swathy 👋</h2>
+    <p>Aspiring Web Developer | Designer | Coder</p>
+    <button onclick="alert('Thanks for visiting!')">Say Hi</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am passionate about web development and design. I love creating 
+      beautiful and functional websites using HTML, CSS, and JavaScript.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+ <h3> project 1</h3>
+
+  <h1>Simple To-Do List</h1>
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add</button>
+  <ul id="taskList"></ul>
+
+  <script>
+    function addTask() {
+      let input = document.getElementById("taskInput");
+      let task = input.value.trim();
+
+      if (task === "") {
+        alert("Please enter a task");
+        return;
+      }
+
+      let li = document.createElement("li");
+      li.textContent = task;
+      document.getElementById("taskList").appendChild(li);
+
+      input.value = ""; // clear input
+    }
+  </script>
+</body>
+</html>
+    <h3>project 2</h3>
+    
+    
+  <!-- Load Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <h1 style="text-align:center;">My Pie Chart</h1>
+  <canvas id="myPieChart" width="0" height="40"></canvas>
+
+  <script>
+    // Get canvas
+    const ctx = document.getElementById('myPieChart').getContext('2d');
+
+    // Create pie chart
+    new Chart(ctx, {
+      type: 'pie',
+      data: {
+        labels: ['HTML', 'CSS', 'JavaScript', 'Python', 'Java'],
+        datasets: [{
+          label: 'My Skills',
+          data: [20, 25, 30, 15, 10], // percentage values
+          backgroundColor: [
+            '#ff6384',
+            '#36a2eb',
+            '#ffce56',
+            '#4caf50',
+            '#9c27b0'
+          ]
+        }]
+      }
+    });
+  </script>
+</body>
+</html>   
+    </div>
+  </section>
+
+   
+<section id="contact" class="contact-section">
+  <h2>📩 Contact Me</h2>
+  
+  
+  <form id="contactForm">
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+    </div>
+    
+    <button type="submit">Send Message</button>
+  </form>
+
+
+  <footer>
+    <p>© 2025 Swathy | All rights reserved.</p>
+  </footer>
+</body>
+</html>
